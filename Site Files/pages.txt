@@ -1,0 +1,26 @@
+# zfertig.com — every page URL
+# Source: pages-sitemap.xml, cross-checked against rendered nav + all in-page links.
+# 12 pages total. Captured 2026-08-11.
+
+https://www.zfertig.com/            # HOME | My Site           — in nav (logo "ZF")
+https://www.zfertig.com/about       # ABOUT | My Site          — in nav
+https://www.zfertig.com/portfolio   # PORTFOLIO | My Site      — in nav ("GAMES")
+https://www.zfertig.com/other       # OTHER WORK | My Site     — in nav
+https://www.zfertig.com/blank       # EXPLORABLES | My Site    — in nav
+https://www.zfertig.com/shout       # SHOUT! | My Site         — NOT in nav; home hero + game prev/next
+https://www.zfertig.com/trees       # WHERE THE TREES LOOK LIKE MONSTERS — NOT in nav; game chain
+https://www.zfertig.com/avocadad    # AVOCADAD | My Site       — NOT in nav; game chain
+https://www.zfertig.com/jobzilla    # JOBZILLA | My Site       — NOT in nav; game chain
+https://www.zfertig.com/quick       # QUICK 16 | My Site       — NOT in nav; game chain only
+https://www.zfertig.com/security    # SECURITY | My Site       — NOT in nav; game chain only
+https://www.zfertig.com/general-8   # "Is it the top 250"      — ORPHAN, sitemap only, no inbound links
+
+# Non-page asset worth archiving (linked from /about as "FULL RESUME"):
+https://www.zfertig.com/_files/ugd/adf027_029d6a640366456da1638c0f95498587.pdf
+
+# Off-site links referenced in footer / body:
+https://github.com/zfert514
+https://codepen.io/zfert514
+https://www.linkedin.com/in/zacharyfertig/
+https://testflight.apple.com/join/xwV3IaFn     # Shout! TestFlight beta
+https://patrickhanrahandesign.com/             # Shout! art credit (Patrick Hanrahan)

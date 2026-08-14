@@ -1,0 +1,121 @@
+# zfertig.com — original (untransformed) media URLs
+#
+# Derived from every wixstatic.com reference found in the rendered DOM of all 12 pages,
+# with everything from /v1/ onward stripped. 84 unique originals out of ~450 served variants.
+#
+# VERIFIED 2026-08-11: fetching .../media/adf027_5211437ae5eb461ba42424931d4afb30~mv2.jpg
+# returned 311,563 bytes; the /v1/fill/w_400,h_400 variant of the same asset returned 54,837
+# bytes. The stripped URL is the original, not a transform.
+#
+# Two account prefixes appear: adf027_ (most of the site) and c837a6_ (the /quick page and one
+# home-page asset). One asset has no prefix at all (8efda6398c724b5ea342287bfe3f5ed0.png) —
+# that is a Wix system/shape asset, not something you uploaded.
+
+# --- site chrome, on every page ---
+https://static.wixstatic.com/media/adf027_9723f356c012421f81cc587347252043~mv2.png
+https://static.wixstatic.com/media/adf027_bfe6c9e9dccd41b1bb61e82990c96b94~mv2.png
+https://static.wixstatic.com/media/8efda6398c724b5ea342287bfe3f5ed0.png
+
+# --- / (home) ---
+https://static.wixstatic.com/media/adf027_de1c4b0c14264ae392ad68a937e0a8d7f000.jpg
+https://static.wixstatic.com/media/c837a6_6a4404bdeeac41c2bf76d3925efd9fb8~mv2.png
+https://static.wixstatic.com/media/adf027_9aa598532df9477a9db12da48653c256~mv2.png
+https://static.wixstatic.com/media/adf027_760428d7ac8d4861aa380a00bff533aa~mv2.png
+https://static.wixstatic.com/media/adf027_ba0f93bf797e46a29d8df1988f80c407~mv2.png
+https://static.wixstatic.com/media/adf027_1a0bedde26e24f42b9103b439015c502~mv2.jpg
+https://static.wixstatic.com/media/adf027_688134c30ff442c8a5ff065320963e4bf003.jpg
+https://static.wixstatic.com/media/adf027_21b1de5f6e8c48028fc5e305222ee149f003.jpg
+https://static.wixstatic.com/media/adf027_67ffaf25edff4142a5651d3d2048c373~mv2.png
+
+# --- /about ---
+https://static.wixstatic.com/media/adf027_5211437ae5eb461ba42424931d4afb30~mv2.jpg
+
+# --- /portfolio ---
+https://static.wixstatic.com/media/adf027_0a3fb98f5c45478189aa1d00383b7bbb~mv2.png
+https://static.wixstatic.com/media/adf027_dad141a4c8444a66b2dd297402eb9b3e~mv2.png
+https://static.wixstatic.com/media/adf027_419b00497baa41f38f8c8e8709bb2bcc~mv2.png
+
+# --- /trees ---
+https://static.wixstatic.com/media/adf027_52c160111f954f289d86af5d80eae8f2~mv2.png
+https://static.wixstatic.com/media/adf027_7a587f83b4d9494aa7aef30e386f5609~mv2.png
+https://static.wixstatic.com/media/adf027_2ad089a026074745ae954e8144791e22~mv2.png
+https://static.wixstatic.com/media/adf027_b6e8c4a5c70e46879495472b688b0b33f003.jpg
+https://static.wixstatic.com/media/adf027_968c2624a4414d89855ea9e04c18b368~mv2.png
+https://static.wixstatic.com/media/adf027_1af53e09abd647e882d174bfbf8b28ce~mv2.png
+https://static.wixstatic.com/media/adf027_b7ee7b5143a74bd496b5d710b6286dae~mv2.png
+https://static.wixstatic.com/media/adf027_6494190703df4e66a8bf65ec437d582d~mv2.png
+
+# --- /avocadad ---
+https://static.wixstatic.com/media/adf027_e9fad9128204451583917767c0c55aa6~mv2.jpg
+https://static.wixstatic.com/media/adf027_74d4c034af224f3b9bcbf5f731a33b5d~mv2.jpg
+https://static.wixstatic.com/media/adf027_0550850a226641b5b85c9d131d3f3b4b~mv2.jpg
+https://static.wixstatic.com/media/adf027_62de56ce67714a51a9dd70982368bde9~mv2.jpg
+https://static.wixstatic.com/media/adf027_3aec0531e90b4b19a84b954d7d3987aaf003.jpg
+https://static.wixstatic.com/media/adf027_c2b208da4fa94e2492e7b1812a4bdbd6~mv2.png
+https://static.wixstatic.com/media/adf027_06132bc2733949a989b2a5e6c55c4aff~mv2.png
+https://static.wixstatic.com/media/adf027_83e6a8f6fa8f46bb9957eed47177f10d~mv2.png
+
+# --- /jobzilla ---
+https://static.wixstatic.com/media/adf027_e561405c8d604d768a72d59360e1404e~mv2.png
+
+# --- /quick (note: c837a6_ prefix) ---
+https://static.wixstatic.com/media/c837a6_7ebdb6856c214a4f8b600a0bbce8292b~mv2.png
+https://static.wixstatic.com/media/c837a6_169535f21253452db149153097ca9874~mv2.png
+https://static.wixstatic.com/media/c837a6_f1f29f052aad44e39d973796741d0af4~mv2.png
+https://static.wixstatic.com/media/c837a6_a7160e48fedf42baafd2cdcc7c5f2b48~mv2.jpg
+https://static.wixstatic.com/media/c837a6_f290e49f4b4f4c93aa76a8ece8dd3ba5~mv2.jpg
+
+# --- /security ---
+https://static.wixstatic.com/media/adf027_2d254ff17e6240eb9dd4f86cf4e62e8c~mv2.png
+https://static.wixstatic.com/media/adf027_6510744488314567927cc135dcc79f73~mv2.png
+https://static.wixstatic.com/media/adf027_8772e9997dc042bb8491cfb68d15b959~mv2.png
+https://static.wixstatic.com/media/adf027_b020fcba5d344cd0aff9062434fb65f5~mv2.png
+https://static.wixstatic.com/media/adf027_cf278b33d56d4196893c77e07c477679~mv2.png
+https://static.wixstatic.com/media/adf027_e21383b52ac049c0a71de04fbfde6b36~mv2.png
+https://static.wixstatic.com/media/adf027_fc45af22059543feb6dfd580be1da454~mv2.png
+https://static.wixstatic.com/media/adf027_c3292a51cf5c4f1caf0e8208ccaec6d3~mv2.png
+
+# --- /other ---
+https://static.wixstatic.com/media/adf027_e47639aaebb64ad19b18471530204603f003.jpg
+
+# --- /shout (41 originals — the richest page) ---
+https://static.wixstatic.com/media/adf027_1c7536c0495d47cfb44eaecf11c62f02~mv2.png
+https://static.wixstatic.com/media/adf027_9f4c3ef0da184207bb672eda0b63868d~mv2.png
+https://static.wixstatic.com/media/adf027_187f8d49042244b08eb8ac5447462c0e~mv2.png
+https://static.wixstatic.com/media/adf027_0d770db9a21f47ca8a6a80fd9ce0320b~mv2.png
+https://static.wixstatic.com/media/adf027_dfb820080e0b4402ab5720eff01f08d3~mv2.png
+https://static.wixstatic.com/media/adf027_2aae6b49db0741bbbb6b20b20fe145c0~mv2.png
+https://static.wixstatic.com/media/adf027_6e0682cbcf9240cca1a9c968f5f2898f~mv2.png
+https://static.wixstatic.com/media/adf027_b513f3c06ff2418b8d9f86486f8d3f90~mv2.jpg
+https://static.wixstatic.com/media/adf027_a94aa8016d054d3c95b8cbc67f0ec6ce~mv2.jpg
+https://static.wixstatic.com/media/adf027_c1197271501d40e59a95ff33aff4d80d~mv2.png
+https://static.wixstatic.com/media/adf027_d7dad8b242ba47f2a000dcb86f15920c~mv2.png
+https://static.wixstatic.com/media/adf027_37c326f4d14f4eed9c46f01c264d1520~mv2.jpg
+https://static.wixstatic.com/media/adf027_7c06bc76a98045e481858f3f2935adf0~mv2.png
+https://static.wixstatic.com/media/adf027_34e9b84ce579438c857b3663b132c5fa~mv2.png
+https://static.wixstatic.com/media/adf027_f4bd07a5230d431aa9d92ee7746ececa~mv2.png
+https://static.wixstatic.com/media/adf027_e8c89e23fe484578b0ac34a8dd9b5770~mv2.png
+https://static.wixstatic.com/media/adf027_68648dad7bd842a88752c00504d38f6ff003.jpg
+https://static.wixstatic.com/media/adf027_9bb9fbc639444b0a8ced49e707ad9645~mv2.png
+https://static.wixstatic.com/media/adf027_de1c4b0c14264ae392ad68a937e0a8d7f003.jpg
+https://static.wixstatic.com/media/adf027_eb3b01c92dff408c9c90530c097a0f41~mv2.png
+https://static.wixstatic.com/media/adf027_4efaf1a02fed45739b80de0175d5c4fb~mv2.jpg
+https://static.wixstatic.com/media/adf027_f09a78c3b16b489dbad06c8b16505517f003.jpg
+https://static.wixstatic.com/media/adf027_68c7388a503a4201abf4db4e8f942f04~mv2.png
+https://static.wixstatic.com/media/adf027_84eee9a8c2734904849a6fdd3141a989~mv2.png
+https://static.wixstatic.com/media/adf027_38e5251c6a154101a0e0f4f4b97a37ac~mv2.png
+https://static.wixstatic.com/media/adf027_1fc6eea0a8934e37972b3fd6177ebcb6~mv2.png
+https://static.wixstatic.com/media/adf027_f0dfb61053a0480fa36f71ac4a5fbac9~mv2.png
+https://static.wixstatic.com/media/adf027_c904db456d154f63bc2d9c1d04c7e767~mv2.png
+https://static.wixstatic.com/media/adf027_2ae649ff273e40d5b86042c52c61dd9f~mv2.png
+https://static.wixstatic.com/media/adf027_82e1c9b172d94c64bcbd31f75b7caa48~mv2.png
+https://static.wixstatic.com/media/adf027_022d19599851484299df1821bcec4faa~mv2.png
+https://static.wixstatic.com/media/adf027_ce4c33750e714a1999ee06e90b30452f~mv2.png
+https://static.wixstatic.com/media/adf027_87d3606a49b14535ae5678f704dc2f32~mv2.png
+https://static.wixstatic.com/media/adf027_63eda9872d1c4f02bf3e61bf63f09cc9~mv2.png
+https://static.wixstatic.com/media/adf027_d506357ef1f44d1190cb484fb2dd833f~mv2.png
+https://static.wixstatic.com/media/adf027_9d7275b2e968417295d5a082daf00052~mv2.png
+https://static.wixstatic.com/media/adf027_4ab7395faf9341c6a55266f83e5eecf2~mv2.png
+
+# --- non-image asset ---
+https://www.zfertig.com/_files/ugd/adf027_029d6a640366456da1638c0f95498587.pdf
