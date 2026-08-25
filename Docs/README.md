@@ -23,5 +23,6 @@ Planning and research for the zfertig.com rebuild, copied from sibling repos on 
 - [responsive-design-pwa.md](research/responsive-design-pwa.md) — responsive/PWA reference (written for the puzzle app, mostly general)
 - [ai-assisted-nextjs-security-reference.md](research/ai-assisted-nextjs-security-reference.md) — Next.js security reference
 - [git-github-best-practices.md](research/git-github-best-practices.md) — Git/GitHub workflow reference
+- [wix-media-archive-storage.md](research/wix-media-archive-storage.md) — open roadblock: 1.5 GB of Wix media blocks the first push
 
 Puzzle-specific research (kenken, killer sudoku, difficulty grading, PDF generation, etc.) and the biscuitlab multi-zone migration runbooks were intentionally left in their home repos.
