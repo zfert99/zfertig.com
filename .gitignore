@@ -48,3 +48,9 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+
+# Wix media archive — exceed GitHub's 100 MB hard limit; kept on disk, out of git.
+# See Docs/research/wix-media-archive-storage.md
+/Site Files/107 - BikeRide_1.avi
+/Site Files/123 - Frame 17.mov
+/Site Files/49 - Master_2.mov
